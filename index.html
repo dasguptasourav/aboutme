@@ -880,6 +880,7 @@
   .cf-btn:disabled{opacity:.6; cursor:default;}
   .cf-note{font-size:0.9rem; color:var(--ink-soft);}
   .cf-note.ok{color:var(--teal);} .cf-note.err{color:#B0413E;}
+  .cf-hp{position:absolute; left:-9999px; width:1px; height:1px; opacity:0;}
 </style>
 <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -2147,6 +2148,7 @@
         <label class="cf-f"><span>I&rsquo;m interested in</span><select name="topic"><option>Fractional Services</option><option>Decision Intelligence Consulting</option><option>Data and Governance Advisory</option><option>Corporate Governance</option><option>Startup Advisory Services</option><option>Something else</option></select></label>
         <label class="cf-f cf-wide"><span>Message</span><textarea name="message" rows="5" required></textarea></label>
       </div>
+      <input type="checkbox" name="botcheck" class="cf-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="cf-row"><button type="submit" class="cf-btn">Send message</button><span class="cf-note" role="status" aria-live="polite"></span></div>
       </form>
     </div>
@@ -2442,7 +2444,8 @@ document.querySelector('.wm-name').addEventListener('click',function(e){ e.preve
   /* To receive messages directly (no email app needed), paste a form endpoint here,
      e.g. from Formspree: 'https://formspree.io/f/xxxxxxx'. Left blank, the form opens
      the visitor's email app with the message filled in. */
-  var FORM_ENDPOINT='';
+  var FORM_ENDPOINT='https://api.web3forms.com/submit';
+  var ACCESS_KEY='bc2e1beb-5778-4d9c-aa04-eb8ba4a09c23';
   var TO='sourav.d.gupta@gmail.com';
   var f=document.getElementById('cform'); if(!f) return;
   var note=f.querySelector('.cf-note'), btn=f.querySelector('.cf-btn');
@@ -2452,11 +2455,12 @@ document.querySelector('.wm-name').addEventListener('click',function(e){ e.preve
     var ok=true;
     ['name','email','message'].forEach(function(n){ var el=f.elements[n], v=el.value.trim(); var bad=!v||(n==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)); el.classList.toggle('bad',bad); if(bad) ok=false; });
     if(!ok){ say('Please add your name, a valid email and a message.','err'); return; }
+    if(f.elements.botcheck && f.elements.botcheck.checked) return;
     var d={name:f.elements.name.value.trim(), email:f.elements.email.value.trim(), org:f.elements.org.value.trim(), topic:f.elements.topic.value, message:f.elements.message.value.trim()};
     if(FORM_ENDPOINT){
       btn.disabled=true; say('Sending\u2026');
-      fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
-        .then(function(r){ if(!r.ok) throw 0; f.reset(); say('Thanks, your message has been sent. I\u2019ll be in touch soon.','ok'); })
+      fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:ACCESS_KEY, subject:'Website enquiry: '+d.topic+' ('+d.name+')', from_name:'Sourav Dasgupta website', name:d.name, email:d.email, organisation:d.org||'-', interested_in:d.topic, message:d.message, botcheck:false})})
+        .then(function(r){ return r.json().then(function(j){ if(!r.ok||!j.success) throw 0; }); }).then(function(){ f.reset(); say('Thanks, your message has been sent. I\u2019ll be in touch soon.','ok'); })
         .catch(function(){ say('Sorry, that didn\u2019t send. Please email '+TO+' directly.','err'); })
         .then(function(){ btn.disabled=false; });
       return;
