@@ -6,12 +6,12 @@
 <title>Sourav Dasgupta — Data &amp; Analytics Leadership</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
 <style>
   :root{
     --ink:#171B26; --ink-soft:#4A4F5C; --paper:#F1EFE6; --paper-raised:#E9E5D8;
     --brass:#A9762C; --brass-deep:#8A5F20; --teal:#1F6F6F; --line:#CFC8B4; --line-soft:#DEDACB;
-    --serif:'Fraunces',Georgia,serif; --sans:'IBM Plex Sans',-apple-system,BlinkMacSystemFont,sans-serif; --mono:'IBM Plex Mono','Courier New',monospace;
+    --serif:'DM Serif Display',Georgia,serif; --sans:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; --mono:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth; scroll-padding-top:80px;}
@@ -881,6 +881,9 @@
   .cf-note{font-size:0.9rem; color:var(--ink-soft);}
   .cf-note.ok{color:var(--teal);} .cf-note.err{color:#B0413E;}
   .cf-hp{position:absolute; left:-9999px; width:1px; height:1px; opacity:0;}
+  /* Typography: DM Serif Display + DM Sans */
+  :is(.of-k,.zz-yrs,.zz-meta,.of-more,.of-lab,.xp-steps i,.xv-yr,.cv-cause,.edu-year,.c-label,.zz-clk,.zz-chip span,.cf-f span,.fw-hint,.pf-hint,.cv-hint,.story-num,.proof-label,.bring-title,.sec-label,.xpl,.ct-say){font-family:var(--sans) !important; text-transform:uppercase; letter-spacing:.08em !important; font-weight:700 !important; font-size:.68rem !important;}
+  :is(h1,h2,.hero-greeting,.of-title,.block-head h2,.of-t,.zz-org,.of-h,.ct-name,.num-cell .num){font-weight:400 !important;}
 </style>
 <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -1018,77 +1021,77 @@
             <title id="clvTitle">Customer lifetime value model</title>
             <desc id="clvDesc">Six feature groups (product usage, account usage, usage trends over time, expansion and contraction, pricing tier, firmographics) feed a set of gradient boosting regressor models split by product: one shared model for Products A, B and C, and separate models for Product D, Product E and other products. The models output predicted lifetime value per account, which feeds paid search bid optimisation.</desc>
             <defs><marker id="clvArrT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F6F6F"/></marker><marker id="clvArrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A9762C"/></marker></defs>
-            <text x="20" y="22" text-anchor="start" font-family="IBM Plex Mono" font-size="10.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">FEATURES</text>
-            <text x="330" y="22" text-anchor="start" font-family="IBM Plex Mono" font-size="10.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">MODELS: GRADIENT BOOSTING REGRESSORS</text>
-            <text x="640" y="22" text-anchor="start" font-family="IBM Plex Mono" font-size="10.5" font-weight="400" fill="#8A5F20" letter-spacing="0.4">OUTPUT</text>
-            <text x="830" y="22" text-anchor="start" font-family="IBM Plex Mono" font-size="10.5" font-weight="400" fill="#8A5F20" letter-spacing="0.4">USE CASE</text>
+            <text x="20" y="22" text-anchor="start" font-family="DM Sans, sans-serif" font-size="10.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">FEATURES</text>
+            <text x="330" y="22" text-anchor="start" font-family="DM Sans, sans-serif" font-size="10.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">MODELS: GRADIENT BOOSTING REGRESSORS</text>
+            <text x="640" y="22" text-anchor="start" font-family="DM Sans, sans-serif" font-size="10.5" font-weight="400" fill="#8A5F20" letter-spacing="0.4">OUTPUT</text>
+            <text x="830" y="22" text-anchor="start" font-family="DM Sans, sans-serif" font-size="10.5" font-weight="400" fill="#8A5F20" letter-spacing="0.4">USE CASE</text>
             <rect x="20" y="40" width="240" height="50" rx="6" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.2"/>
-            <text x="36" y="61" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Product usage</text>
-            <text x="36" y="79" text-anchor="start" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Activity in the product</text>
+            <text x="36" y="61" text-anchor="start" font-family="DM Sans, sans-serif" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Product usage</text>
+            <text x="36" y="79" text-anchor="start" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Activity in the product</text>
             <line x1="260" y1="65.0" x2="290" y2="65.0" stroke="#1F6F6F" stroke-width="1.2"/>
             <rect x="20" y="104" width="240" height="50" rx="6" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.2"/>
-            <text x="36" y="125" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Account usage</text>
-            <text x="36" y="143" text-anchor="start" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Activity across the account</text>
+            <text x="36" y="125" text-anchor="start" font-family="DM Sans, sans-serif" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Account usage</text>
+            <text x="36" y="143" text-anchor="start" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Activity across the account</text>
             <line x1="260" y1="129.0" x2="290" y2="129.0" stroke="#1F6F6F" stroke-width="1.2"/>
             <rect x="20" y="168" width="240" height="50" rx="6" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.2"/>
-            <text x="36" y="189" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Usage trends</text>
-            <text x="36" y="207" text-anchor="start" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Both, tracked over time</text>
+            <text x="36" y="189" text-anchor="start" font-family="DM Sans, sans-serif" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Usage trends</text>
+            <text x="36" y="207" text-anchor="start" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Both, tracked over time</text>
             <line x1="260" y1="193.0" x2="290" y2="193.0" stroke="#1F6F6F" stroke-width="1.2"/>
             <rect x="20" y="232" width="240" height="50" rx="6" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.2"/>
-            <text x="36" y="253" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Expansion &amp; contraction</text>
-            <text x="36" y="271" text-anchor="start" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Account growth and decline</text>
+            <text x="36" y="253" text-anchor="start" font-family="DM Sans, sans-serif" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Expansion &amp; contraction</text>
+            <text x="36" y="271" text-anchor="start" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Account growth and decline</text>
             <line x1="260" y1="257.0" x2="290" y2="257.0" stroke="#1F6F6F" stroke-width="1.2"/>
             <rect x="20" y="296" width="240" height="50" rx="6" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.2"/>
-            <text x="36" y="317" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Pricing tier</text>
-            <text x="36" y="335" text-anchor="start" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Standard, Premium, Enterprise</text>
+            <text x="36" y="317" text-anchor="start" font-family="DM Sans, sans-serif" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Pricing tier</text>
+            <text x="36" y="335" text-anchor="start" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Standard, Premium, Enterprise</text>
             <line x1="260" y1="321.0" x2="290" y2="321.0" stroke="#1F6F6F" stroke-width="1.2"/>
             <rect x="20" y="360" width="240" height="50" rx="6" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.2"/>
-            <text x="36" y="381" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Firmographics</text>
-            <text x="36" y="399" text-anchor="start" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Company profile data</text>
+            <text x="36" y="381" text-anchor="start" font-family="DM Sans, sans-serif" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Firmographics</text>
+            <text x="36" y="399" text-anchor="start" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Company profile data</text>
             <line x1="260" y1="385.0" x2="290" y2="385.0" stroke="#1F6F6F" stroke-width="1.2"/>
             <line x1="290" y1="65.0" x2="290" y2="385.0" stroke="#1F6F6F" stroke-width="1.2"/>
             <rect x="318" y="44.0" width="268" height="362" rx="10" fill="none" stroke="#4A4F5C" stroke-width="1" stroke-dasharray="5 4"/>
             <line x1="290" y1="225.0" x2="328" y2="93.0" stroke="#1F6F6F" stroke-width="1.2" marker-end="url(#clvArrT)"/>
             <rect x="330" y="58.0" width="244" height="70" rx="6" fill="#F8F6EF" stroke="#171B26" stroke-width="1.2"/>
             <rect x="530" y="102.0" width="36" height="18" rx="9" fill="none" stroke="#1F6F6F" stroke-width="1"/>
-            <text x="548" y="115.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">GBR</text>
-            <text x="344" y="88.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Products A · B · C</text>
-            <text x="344" y="108.0" text-anchor="start" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">One shared model</text>
+            <text x="548" y="115.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="9.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">GBR</text>
+            <text x="344" y="88.0" text-anchor="start" font-family="DM Sans, sans-serif" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Products A · B · C</text>
+            <text x="344" y="108.0" text-anchor="start" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">One shared model</text>
             <line x1="574" y1="93.0" x2="604" y2="93.0" stroke="#A9762C" stroke-width="1.2"/>
             <line x1="290" y1="225.0" x2="328" y2="181.0" stroke="#1F6F6F" stroke-width="1.2" marker-end="url(#clvArrT)"/>
             <rect x="330" y="146.0" width="244" height="70" rx="6" fill="#F8F6EF" stroke="#171B26" stroke-width="1.2"/>
             <rect x="530" y="190.0" width="36" height="18" rx="9" fill="none" stroke="#1F6F6F" stroke-width="1"/>
-            <text x="548" y="203.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">GBR</text>
-            <text x="344" y="176.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Product D</text>
-            <text x="344" y="196.0" text-anchor="start" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Own model</text>
+            <text x="548" y="203.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="9.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">GBR</text>
+            <text x="344" y="176.0" text-anchor="start" font-family="DM Sans, sans-serif" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Product D</text>
+            <text x="344" y="196.0" text-anchor="start" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Own model</text>
             <line x1="574" y1="181.0" x2="604" y2="181.0" stroke="#A9762C" stroke-width="1.2"/>
             <line x1="290" y1="225.0" x2="328" y2="269.0" stroke="#1F6F6F" stroke-width="1.2" marker-end="url(#clvArrT)"/>
             <rect x="330" y="234.0" width="244" height="70" rx="6" fill="#F8F6EF" stroke="#171B26" stroke-width="1.2"/>
             <rect x="530" y="278.0" width="36" height="18" rx="9" fill="none" stroke="#1F6F6F" stroke-width="1"/>
-            <text x="548" y="291.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">GBR</text>
-            <text x="344" y="264.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Product E</text>
-            <text x="344" y="284.0" text-anchor="start" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Own model</text>
+            <text x="548" y="291.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="9.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">GBR</text>
+            <text x="344" y="264.0" text-anchor="start" font-family="DM Sans, sans-serif" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Product E</text>
+            <text x="344" y="284.0" text-anchor="start" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Own model</text>
             <line x1="574" y1="269.0" x2="604" y2="269.0" stroke="#A9762C" stroke-width="1.2"/>
             <line x1="290" y1="225.0" x2="328" y2="357.0" stroke="#1F6F6F" stroke-width="1.2" marker-end="url(#clvArrT)"/>
             <rect x="330" y="322.0" width="244" height="70" rx="6" fill="#F8F6EF" stroke="#171B26" stroke-width="1.2"/>
             <rect x="530" y="366.0" width="36" height="18" rx="9" fill="none" stroke="#1F6F6F" stroke-width="1"/>
-            <text x="548" y="379.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">GBR</text>
-            <text x="344" y="352.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Other products</text>
-            <text x="344" y="372.0" text-anchor="start" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">One model each</text>
+            <text x="548" y="379.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="9.5" font-weight="400" fill="#1F6F6F" letter-spacing="0.4">GBR</text>
+            <text x="344" y="352.0" text-anchor="start" font-family="DM Sans, sans-serif" font-size="13" font-weight="600" fill="#171B26" letter-spacing="0.4">Other products</text>
+            <text x="344" y="372.0" text-anchor="start" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">One model each</text>
             <line x1="574" y1="357.0" x2="604" y2="357.0" stroke="#A9762C" stroke-width="1.2"/>
             <line x1="604" y1="93.0" x2="604" y2="357.0" stroke="#A9762C" stroke-width="1.2"/>
             <line x1="604" y1="225.0" x2="638" y2="225.0" stroke="#A9762C" stroke-width="1.4" marker-end="url(#clvArrB)"/>
             <rect x="640" y="165.0" width="150" height="120" rx="8" fill="#FBF3E4" stroke="#A9762C" stroke-width="1.6"/>
-            <text x="715" y="207.0" text-anchor="middle" font-family="Fraunces" font-size="16" font-weight="600" fill="#8A5F20" letter-spacing="0.4">Predicted</text>
-            <text x="715" y="227.0" text-anchor="middle" font-family="Fraunces" font-size="16" font-weight="600" fill="#8A5F20" letter-spacing="0.4">lifetime value</text>
-            <text x="715" y="251.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="12" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">per account</text>
+            <text x="715" y="207.0" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="16" font-weight="600" fill="#8A5F20" letter-spacing="0.4">Predicted</text>
+            <text x="715" y="227.0" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="16" font-weight="600" fill="#8A5F20" letter-spacing="0.4">lifetime value</text>
+            <text x="715" y="251.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">per account</text>
             <line x1="790" y1="225.0" x2="828" y2="225.0" stroke="#A9762C" stroke-width="1.4" marker-end="url(#clvArrB)"/>
             <rect x="830" y="145.0" width="160" height="160" rx="8" fill="#FFFFFF" stroke="#8A5F20" stroke-width="1.4"/>
-            <text x="910" y="179.0" text-anchor="middle" font-family="Fraunces" font-size="15" font-weight="600" fill="#171B26" letter-spacing="0.4">Paid search</text>
-            <text x="910" y="199.0" text-anchor="middle" font-family="Fraunces" font-size="15" font-weight="600" fill="#171B26" letter-spacing="0.4">optimisation</text>
-            <text x="910" y="231.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Bid on predicted value,</text>
-            <text x="910" y="248.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">not last-click</text>
-            <text x="910" y="265.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">conversion alone</text>
+            <text x="910" y="179.0" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="15" font-weight="600" fill="#171B26" letter-spacing="0.4">Paid search</text>
+            <text x="910" y="199.0" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="15" font-weight="600" fill="#171B26" letter-spacing="0.4">optimisation</text>
+            <text x="910" y="231.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">Bid on predicted value,</text>
+            <text x="910" y="248.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">not last-click</text>
+            <text x="910" y="265.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="400" fill="#4A4F5C" letter-spacing="0.4">conversion alone</text>
             </svg>
           <div class="diagram-caption">Six feature groups feed gradient boosting regressors split by product line. Predicted lifetime value per account then sets how much each paid search click is worth.</div>
         </div>
@@ -1176,12 +1179,12 @@
               <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F6F6F"/></marker>
               <marker id="arrBrass" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A9762C"/></marker>
             </defs>
-            <text x="-52" y="46" font-family="IBM Plex Mono" font-size="10.5" fill="#1F6F6F" letter-spacing="0.5">SALES-LED</text>
-            <text x="-52" y="346" font-family="IBM Plex Mono" font-size="10.5" fill="#A9762C" letter-spacing="0.5">PRODUCT-LED</text>
+            <text x="-52" y="46" font-family="DM Sans, sans-serif" font-size="10.5" fill="#1F6F6F" letter-spacing="0.5">SALES-LED</text>
+            <text x="-52" y="346" font-family="DM Sans, sans-serif" font-size="10.5" fill="#A9762C" letter-spacing="0.5">PRODUCT-LED</text>
             <rect x="120" y="30" width="140" height="230" rx="6" fill="#F8F6EF" stroke="#171B26" stroke-width="1.4"/>
-            <text x="190" y="150" text-anchor="middle" font-family="Fraunces" font-size="17" fill="#171B26">New</text>
-            <text x="190" y="170" text-anchor="middle" font-family="Fraunces" font-size="17" fill="#171B26">#Seats</text>
-            <g font-family="IBM Plex Sans" font-size="12.5" fill="#171B26">
+            <text x="190" y="150" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="17" fill="#171B26">New</text>
+            <text x="190" y="170" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="17" fill="#171B26">#Seats</text>
+            <g font-family="DM Sans, sans-serif" font-size="12.5" fill="#171B26">
               <text x="98" y="64" text-anchor="end">Land</text>
               <line x1="102" y1="60" x2="118" y2="60" stroke="#1F6F6F" stroke-width="1.4" marker-end="url(#arrTeal)"/>
               <text x="98" y="104" text-anchor="end">Cross-sell bundle</text>
@@ -1192,9 +1195,9 @@
               <line x1="102" y1="180" x2="118" y2="180" stroke="#1F6F6F" stroke-width="1.4" marker-end="url(#arrTeal)"/>
             </g>
             <rect x="120" y="330" width="140" height="230" rx="6" fill="#F8F6EF" stroke="#171B26" stroke-width="1.4"/>
-            <text x="190" y="440" text-anchor="middle" font-family="Fraunces" font-size="16" fill="#171B26">Opening</text>
-            <text x="190" y="460" text-anchor="middle" font-family="Fraunces" font-size="16" fill="#171B26">#Seats</text>
-            <g font-family="IBM Plex Sans" font-size="12.5" fill="#171B26">
+            <text x="190" y="440" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="16" fill="#171B26">Opening</text>
+            <text x="190" y="460" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="16" fill="#171B26">#Seats</text>
+            <g font-family="DM Sans, sans-serif" font-size="12.5" fill="#171B26">
               <line x1="260" y1="360" x2="378" y2="360" stroke="#A9762C" stroke-width="1.4" marker-end="url(#arrBrass)"/>
               <text x="266" y="352">Expand</text>
               <line x1="260" y1="400" x2="378" y2="400" stroke="#A9762C" stroke-width="1.4" marker-end="url(#arrBrass)"/>
@@ -1206,36 +1209,36 @@
             </g>
             <line x1="260" y1="145" x2="378" y2="145" stroke="#1F6F6F" stroke-width="1.4" marker-end="url(#arrTeal)"/>
             <rect x="382" y="30" width="150" height="530" rx="6" fill="#F8F6EF" stroke="#171B26" stroke-width="1.4"/>
-            <text x="457" y="300" text-anchor="middle" font-family="Fraunces" font-size="18" fill="#171B26">Closing</text>
-            <text x="457" y="322" text-anchor="middle" font-family="Fraunces" font-size="18" fill="#171B26">#Seats</text>
+            <text x="457" y="300" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="18" fill="#171B26">Closing</text>
+            <text x="457" y="322" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="18" fill="#171B26">#Seats</text>
             <circle cx="590" cy="295" r="18" fill="#F1EFE6" stroke="#171B26" stroke-width="1.4"/>
-            <text x="590" y="300" text-anchor="middle" font-family="IBM Plex Mono" font-size="14" fill="#171B26">&#215;</text>
+            <text x="590" y="300" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="14" fill="#171B26">&#215;</text>
             <line x1="532" y1="295" x2="572" y2="295" stroke="#171B26" stroke-width="1.4" marker-end="url(#arrTeal)"/>
             <rect x="628" y="90" width="190" height="410" rx="6" fill="#F8F6EF" stroke="#171B26" stroke-width="1.4"/>
-            <text x="723" y="118" text-anchor="middle" font-family="Fraunces" font-size="16" fill="#171B26">$ / Paid Seat</text>
+            <text x="723" y="118" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="16" fill="#171B26">$ / Paid Seat</text>
             <line x1="608" y1="295" x2="626" y2="295" stroke="#171B26" stroke-width="1.4" marker-end="url(#arrTeal)"/>
             <rect x="646" y="140" width="154" height="90" rx="6" fill="#FFFFFF" stroke="#4A4F5C" stroke-width="1.1"/>
-            <text x="723" y="180" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" fill="#171B26">$ / PS</text>
-            <text x="723" y="198" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" fill="#171B26">Standard</text>
+            <text x="723" y="180" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="13" fill="#171B26">$ / PS</text>
+            <text x="723" y="198" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="13" fill="#171B26">Standard</text>
             <rect x="646" y="248" width="154" height="90" rx="6" fill="#FFFFFF" stroke="#4A4F5C" stroke-width="1.1"/>
-            <text x="723" y="288" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" fill="#171B26">$ / PS</text>
-            <text x="723" y="306" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" fill="#171B26">Premium</text>
+            <text x="723" y="288" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="13" fill="#171B26">$ / PS</text>
+            <text x="723" y="306" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="13" fill="#171B26">Premium</text>
             <rect x="646" y="356" width="154" height="90" rx="6" fill="#FFFFFF" stroke="#4A4F5C" stroke-width="1.1"/>
-            <text x="723" y="396" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" fill="#171B26">$ / PS</text>
-            <text x="723" y="414" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" fill="#171B26">Enterprise</text>
+            <text x="723" y="396" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="13" fill="#171B26">$ / PS</text>
+            <text x="723" y="414" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="13" fill="#171B26">Enterprise</text>
             <circle cx="856" cy="295" r="18" fill="#F1EFE6" stroke="#171B26" stroke-width="1.4"/>
-            <text x="856" y="300" text-anchor="middle" font-family="IBM Plex Mono" font-size="14" fill="#171B26">=</text>
+            <text x="856" y="300" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="14" fill="#171B26">=</text>
             <line x1="818" y1="295" x2="838" y2="295" stroke="#171B26" stroke-width="1.4" marker-end="url(#arrTeal)"/>
             <rect x="896" y="160" width="256" height="270" rx="6" fill="#FBF3E4" stroke="#A9762C" stroke-width="1.6"/>
-            <text x="1024" y="190" text-anchor="middle" font-family="Fraunces" font-weight="600" font-size="18" fill="#8A5F20">Closing ARR</text>
+            <text x="1024" y="190" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-weight="600" font-size="18" fill="#8A5F20">Closing ARR</text>
             <line x1="874" y1="295" x2="894" y2="295" stroke="#A9762C" stroke-width="1.6" marker-end="url(#arrBrass)"/>
             <rect x="916" y="230" width="100" height="170" rx="6" fill="#FFFFFF" stroke="#8A5F20" stroke-width="1.2"/>
-            <text x="966" y="300" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" fill="#171B26">High</text>
-            <text x="966" y="316" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" fill="#171B26">Touch</text>
-            <text x="966" y="332" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" fill="#171B26">ARR</text>
+            <text x="966" y="300" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" fill="#171B26">High</text>
+            <text x="966" y="316" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" fill="#171B26">Touch</text>
+            <text x="966" y="332" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" fill="#171B26">ARR</text>
             <rect x="1032" y="230" width="100" height="170" rx="6" fill="#FFFFFF" stroke="#8A5F20" stroke-width="1.2"/>
-            <text x="1082" y="300" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" fill="#171B26">Flywheel</text>
-            <text x="1082" y="316" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" fill="#171B26">ARR</text>
+            <text x="1082" y="300" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" fill="#171B26">Flywheel</text>
+            <text x="1082" y="316" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" fill="#171B26">ARR</text>
           </svg>
           <div class="diagram-caption">Bridge model: seat-level movement (sales-led and product-led) &#215; price realised per paid seat by tier = closing ARR, split by go-to-market motion.</div>
         </div>
@@ -1326,75 +1329,75 @@
           <defs><marker id="coeArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#A9762C"/></marker></defs>
           <circle cx="560" cy="330" r="232" fill="none" stroke="#4A4F5C" stroke-width="1.3" stroke-dasharray="6 5"/>
           <path d="M481.2,216.7 A138,138 0 0 1 638.8,216.7 L601.1,270.9 A72,72 0 0 0 518.9,270.9 Z" fill="#DCEBE8" stroke="#1F6F6F" stroke-width="1.1"/>
-          <text x="560.0" y="222.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" fill="#171B26">Visual</text><text x="560.0" y="237.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" fill="#171B26">Analytics</text>
+          <text x="560.0" y="222.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" fill="#171B26">Visual</text><text x="560.0" y="237.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" fill="#171B26">Analytics</text>
           <path d="M643.4,220.1 A138,138 0 0 1 692.1,369.9 L628.9,350.8 A72,72 0 0 0 603.5,272.6 Z" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.1"/>
-          <text x="659.9" y="294.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" fill="#171B26">Tools &amp;</text><text x="659.9" y="309.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" fill="#171B26">Technology</text>
+          <text x="659.9" y="294.6" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" fill="#171B26">Tools &amp;</text><text x="659.9" y="309.6" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" fill="#171B26">Technology</text>
           <path d="M690.3,375.4 A138,138 0 0 1 562.9,468.0 L561.5,402.0 A72,72 0 0 0 628.0,353.7 Z" fill="#DCEBE8" stroke="#1F6F6F" stroke-width="1.1"/>
-          <text x="621.7" y="411.9" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" fill="#171B26">BI</text><text x="621.7" y="426.9" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" fill="#171B26">Processes</text>
+          <text x="621.7" y="411.9" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" fill="#171B26">BI</text><text x="621.7" y="426.9" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" fill="#171B26">Processes</text>
           <path d="M557.1,468.0 A138,138 0 0 1 429.7,375.4 L492.0,353.7 A72,72 0 0 0 558.5,402.0 Z" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.1"/>
-          <text x="498.3" y="418.9" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" fill="#171B26">People</text>
+          <text x="498.3" y="418.9" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" fill="#171B26">People</text>
           <path d="M427.9,369.9 A138,138 0 0 1 476.6,220.1 L516.5,272.6 A72,72 0 0 0 491.1,350.8 Z" fill="#DCEBE8" stroke="#1F6F6F" stroke-width="1.1"/>
-          <text x="460.1" y="294.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" fill="#171B26">Transformed &amp;</text><text x="460.1" y="309.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="11.5" fill="#171B26">Cleansed Data</text>
+          <text x="460.1" y="294.6" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" fill="#171B26">Transformed &amp;</text><text x="460.1" y="309.6" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" fill="#171B26">Cleansed Data</text>
           <circle cx="560" cy="330" r="62" fill="#FBF3E4" stroke="#A9762C" stroke-width="1.6"/>
-          <text x="560" y="327" text-anchor="middle" font-family="Fraunces" font-weight="600" font-size="15" fill="#8A5F20">BI Core</text><text x="560" y="345" text-anchor="middle" font-family="Fraunces" font-weight="600" font-size="15" fill="#8A5F20">Group</text>
+          <text x="560" y="327" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-weight="600" font-size="15" fill="#8A5F20">BI Core</text><text x="560" y="345" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-weight="600" font-size="15" fill="#8A5F20">Group</text>
           <circle cx="560.0" cy="98.0" r="54" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.4"/>
-          <text x="560.0" y="94.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Education &amp;</text>
-          <text x="560.0" y="110.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Enablement</text>
-          <text x="494.0" y="68.0" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">Visualisation best practice, perception and consistency</text>
-          <text x="494.0" y="83.0" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">Data quality and experimentation</text>
+          <text x="560.0" y="94.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Education &amp;</text>
+          <text x="560.0" y="110.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Enablement</text>
+          <text x="494.0" y="68.0" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">Visualisation best practice, perception and consistency</text>
+          <text x="494.0" y="83.0" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">Data quality and experimentation</text>
           <circle cx="696.4" cy="142.3" r="54" fill="#F6EBD8" stroke="#A9762C" stroke-width="1.4"/>
-          <text x="696.4" y="138.3" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">CSS</text>
-          <text x="696.4" y="154.3" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Analytics</text>
+          <text x="696.4" y="138.3" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">CSS</text>
+          <text x="696.4" y="154.3" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Analytics</text>
           <circle cx="780.6" cy="258.3" r="54" fill="#F6EBD8" stroke="#A9762C" stroke-width="1.4"/>
-          <text x="780.6" y="254.3" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Customer</text>
-          <text x="780.6" y="270.3" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Analytics</text>
+          <text x="780.6" y="254.3" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Customer</text>
+          <text x="780.6" y="270.3" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Analytics</text>
           <circle cx="780.6" cy="401.7" r="54" fill="#F6EBD8" stroke="#A9762C" stroke-width="1.4"/>
-          <text x="780.6" y="397.7" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Marketing</text>
-          <text x="780.6" y="413.7" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Analytics</text>
+          <text x="780.6" y="397.7" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Marketing</text>
+          <text x="780.6" y="413.7" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Analytics</text>
           <circle cx="696.4" cy="517.7" r="54" fill="#F6EBD8" stroke="#A9762C" stroke-width="1.4"/>
-          <text x="696.4" y="513.7" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Product</text>
-          <text x="696.4" y="529.7" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Analytics</text>
+          <text x="696.4" y="513.7" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Product</text>
+          <text x="696.4" y="529.7" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Analytics</text>
           <circle cx="560.0" cy="562.0" r="54" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.4"/>
-          <text x="560.0" y="558.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Decision</text>
-          <text x="560.0" y="574.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Science</text>
-          <text x="626.0" y="580.0" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">Standards, definitions,</text>
-          <text x="626.0" y="595.0" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">single source of truth</text>
+          <text x="560.0" y="558.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Decision</text>
+          <text x="560.0" y="574.0" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Science</text>
+          <text x="626.0" y="580.0" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">Standards, definitions,</text>
+          <text x="626.0" y="595.0" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">single source of truth</text>
           <circle cx="423.6" cy="517.7" r="54" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.4"/>
-          <text x="423.6" y="513.7" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Data</text>
-          <text x="423.6" y="529.7" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Engineering</text>
-          <text x="357.6" y="506.7" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">Data models, quality,</text>
-          <text x="357.6" y="521.7" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">governance, lineage</text>
-          <text x="357.6" y="536.7" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">and pipelines</text>
+          <text x="423.6" y="513.7" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Data</text>
+          <text x="423.6" y="529.7" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Engineering</text>
+          <text x="357.6" y="506.7" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">Data models, quality,</text>
+          <text x="357.6" y="521.7" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">governance, lineage</text>
+          <text x="357.6" y="536.7" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">and pipelines</text>
           <circle cx="339.4" cy="401.7" r="54" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.4"/>
-          <text x="339.4" y="389.7" text-anchor="middle" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#171B26">Platform:</text>
-          <text x="339.4" y="405.7" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="400" fill="#171B26">Stats &amp;</text>
-          <text x="339.4" y="421.7" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Metrics</text>
-          <text x="273.4" y="390.7" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">Metric management,</text>
-          <text x="273.4" y="405.7" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">computation and pipeline;</text>
-          <text x="273.4" y="420.7" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">statistical analysis</text>
+          <text x="339.4" y="389.7" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="10.5" font-weight="400" fill="#171B26">Platform:</text>
+          <text x="339.4" y="405.7" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#171B26">Stats &amp;</text>
+          <text x="339.4" y="421.7" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Metrics</text>
+          <text x="273.4" y="390.7" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">Metric management,</text>
+          <text x="273.4" y="405.7" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">computation and pipeline;</text>
+          <text x="273.4" y="420.7" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">statistical analysis</text>
           <circle cx="339.4" cy="258.3" r="54" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.4"/>
-          <text x="339.4" y="246.3" text-anchor="middle" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#171B26">Platform:</text>
-          <text x="339.4" y="262.3" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="400" fill="#171B26">Exploration</text>
-          <text x="339.4" y="278.3" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Analysis</text>
-          <text x="273.4" y="247.3" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">Notebooks, data discovery,</text>
-          <text x="273.4" y="262.3" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">exploratory analysis</text>
-          <text x="273.4" y="277.3" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">and visualisation</text>
+          <text x="339.4" y="246.3" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="10.5" font-weight="400" fill="#171B26">Platform:</text>
+          <text x="339.4" y="262.3" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#171B26">Exploration</text>
+          <text x="339.4" y="278.3" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Analysis</text>
+          <text x="273.4" y="247.3" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">Notebooks, data discovery,</text>
+          <text x="273.4" y="262.3" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">exploratory analysis</text>
+          <text x="273.4" y="277.3" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">and visualisation</text>
           <circle cx="423.6" cy="142.3" r="54" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.4"/>
-          <text x="423.6" y="130.3" text-anchor="middle" font-family="IBM Plex Sans" font-size="10.5" font-weight="400" fill="#171B26">Platform:</text>
-          <text x="423.6" y="146.3" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="400" fill="#171B26">Analytics</text>
-          <text x="423.6" y="162.3" text-anchor="middle" font-family="IBM Plex Sans" font-size="12.5" font-weight="600" fill="#171B26">Pipeline</text>
-          <text x="357.6" y="131.3" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">Analytics clients and service,</text>
-          <text x="357.6" y="146.3" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">events catalogue,</text>
-          <text x="357.6" y="161.3" text-anchor="end" font-family="IBM Plex Sans" font-size="11.5" fill="#4A4F5C">cloud events tables</text>
+          <text x="423.6" y="130.3" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="10.5" font-weight="400" fill="#171B26">Platform:</text>
+          <text x="423.6" y="146.3" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="400" fill="#171B26">Analytics</text>
+          <text x="423.6" y="162.3" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#171B26">Pipeline</text>
+          <text x="357.6" y="131.3" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">Analytics clients and service,</text>
+          <text x="357.6" y="146.3" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">events catalogue,</text>
+          <text x="357.6" y="161.3" text-anchor="end" font-family="DM Sans, sans-serif" font-size="11.5" fill="#4A4F5C">cloud events tables</text>
           <path d="M728.1,98.6 Q849.1,214.3 924,316" fill="none" stroke="#A9762C" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#coeArr)"/>
           <path d="M832.0,241.6 Q901.0,285.8 924,316" fill="none" stroke="#A9762C" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#coeArr)"/>
           <path d="M832.0,418.4 Q901.0,374.2 924,356" fill="none" stroke="#A9762C" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#coeArr)"/>
           <path d="M728.1,561.4 Q849.1,445.7 924,356" fill="none" stroke="#A9762C" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#coeArr)"/>
-          <text x="930" y="328" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#171B26">Best practice, support,</text>
-          <text x="930" y="343" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#171B26">collaboration, mentorship,</text>
-          <text x="930" y="358" font-family="IBM Plex Sans" font-size="11.5" font-weight="500" fill="#171B26">process improvement</text>
-          <circle cx="70" cy="625" r="7" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.3"/><text x="84" y="629" font-family="IBM Plex Mono" font-size="11" fill="#4A4F5C">Platform and foundation teams</text>
-          <circle cx="330" cy="625" r="7" fill="#F6EBD8" stroke="#A9762C" stroke-width="1.3"/><text x="344" y="629" font-family="IBM Plex Mono" font-size="11" fill="#4A4F5C">Embedded analytics teams</text>
+          <text x="930" y="328" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="500" fill="#171B26">Best practice, support,</text>
+          <text x="930" y="343" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="500" fill="#171B26">collaboration, mentorship,</text>
+          <text x="930" y="358" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="500" fill="#171B26">process improvement</text>
+          <circle cx="70" cy="625" r="7" fill="#E6F0EE" stroke="#1F6F6F" stroke-width="1.3"/><text x="84" y="629" font-family="DM Sans, sans-serif" font-size="11" fill="#4A4F5C">Platform and foundation teams</text>
+          <circle cx="330" cy="625" r="7" fill="#F6EBD8" stroke="#A9762C" stroke-width="1.3"/><text x="344" y="629" font-family="DM Sans, sans-serif" font-size="11" fill="#4A4F5C">Embedded analytics teams</text>
           </svg>
           <div class="diagram-caption">The BI Core Group sits at the centre, built on five pillars. Platform and foundation teams build the shared layers. Embedded analytics teams keep their reporting lines and draw best practice, support and mentorship from the hub.</div>
         </div>
