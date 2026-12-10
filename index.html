@@ -912,7 +912,9 @@
     .zz-h .zz-item::after{content:""; position:absolute; left:50%; width:2px; margin-left:-1px; height:16px; background:var(--c); opacity:.5;}
     .zz-h .zz-t::after{top:100%;} .zz-h .zz-b::after{bottom:100%;}
     .zz-h .zz-item.on .zz-dot{transform:translateX(-50%) scale(1.25);}
-    .zz-detail{display:block; margin-top:22px; background:var(--paper-hi); border:1px solid var(--line); border-top:3px solid var(--c,var(--brass)); border-radius:10px; padding:20px 24px 14px; min-height:120px;}
+    .zz-detail{display:block; margin-top:0; max-height:0; opacity:0; overflow:hidden; padding-top:0 !important; padding-bottom:0 !important; border-width:0 !important; transition:max-height .35s ease, opacity .25s ease, margin-top .35s ease;}
+    .zz-detail.open{margin-top:22px; max-height:900px; opacity:1; padding-top:20px !important; padding-bottom:14px !important; border-width:1px !important; border-top-width:3px !important;}
+    .zz-detail{background:var(--paper-hi); border-style:solid; border-color:var(--line); border-top-color:var(--c,var(--brass)); border-radius:10px; padding-left:24px; padding-right:24px;}
     .zz-detail .zd-h{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 14px; margin-bottom:4px;}
     .zz-detail .zd-org{font-family:var(--serif); font-size:1.4rem; color:var(--ink);}
     .zz-detail .zd-role{color:var(--ink-soft);}
@@ -933,7 +935,7 @@
   }
 
   /* Industry experience chart */
-  .ind{--i0:#00897A; --i1:#B87A10; --i2:#3D6FD1; --i3:#B8487E; margin-top:40px; background:var(--paper-hi); border:1px solid var(--line); border-radius:12px; padding:24px 26px 18px;}
+  .ind{--i0:#00897A; --i1:#B87A10; --i2:#3D6FD1; --i3:#B8487E; margin-top:40px;}
   .ind-t{font-family:var(--serif); font-weight:400; font-size:1.35rem; margin:0 0 2px;}
   .ind-sub{color:var(--ink-soft); font-size:.9rem; margin:0 0 14px;}
   .ind-leg{display:flex; flex-wrap:wrap; gap:6px 18px; margin:0 0 16px; font-size:.82rem; color:var(--ink-soft);}
@@ -954,13 +956,33 @@
   .ind-tbl th{font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-soft);}
   .ind-tip{position:fixed; pointer-events:none; z-index:60; background:var(--ink); color:#fff; font-size:.8rem; line-height:1.45; padding:8px 10px; border-radius:6px; max-width:280px; opacity:0; transition:opacity .12s;}
   .ind-tip b{display:block; margin-bottom:2px;}
-  @media (max-width:640px){ .ind{padding:18px 16px;} .ind-bars{grid-template-columns:118px 1fr; gap:8px 10px;} .ind-lab{font-size:.78rem;} }
+  @media (max-width:640px){ .ind-bars{grid-template-columns:118px 1fr; gap:8px 10px;} .ind-lab{font-size:.78rem;} }
   .num-grid.n3 > .num-cell{flex-basis:calc((100% - 64px) / 3);}
   @media (max-width:760px){ .num-grid.n3 > .num-cell{flex-basis:100%;} }
   .num-row{display:flex; align-items:center; gap:14px; margin-bottom:8px;}
   .num-row .num{margin-bottom:0 !important;}
   .num-ic{flex:0 0 44px; width:44px; height:44px; border-radius:50%; display:grid; place-items:center; color:var(--brass-deep); background:color-mix(in srgb, var(--brass) 12%, transparent);}
   .num-ic svg{width:24px; height:24px;}
+
+  /* Data is in my DNA */
+  .dna{--de:#00897A; --da:#3D6FD1; --dd:#B87A10; margin:0 0 40px;}
+  .dna-t{font-family:var(--serif); font-weight:400; font-size:1.45rem; margin:0 0 4px;}
+  .dna-lead{color:var(--ink-soft); margin:0 0 14px; max-width:72ch;}
+  .dna-leg{display:flex; flex-wrap:wrap; gap:6px 18px; font-size:.8rem; color:var(--ink-soft); margin:0 0 4px;}
+  .dna-leg i{display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:6px; vertical-align:-1px;}
+  .dna-fig svg{width:100%; height:auto; display:block; overflow:visible;}
+  .dna-fig text{font-family:var(--sans);}
+  .dna-fig .rung{cursor:pointer; outline:none;}
+  .dna-fig .rung:hover .rl, .dna-fig .rung:focus .rl, .dna-fig .rung.on .rl{stroke-width:5;}
+  .dna-foot{margin:10px 0 0; padding-top:12px; border-top:1px solid var(--line); font-size:.88rem; color:var(--ink-soft);}
+  .dna-foot b{color:var(--ink);}
+  .dna-hint{opacity:.8;}
+  .dna-tip{position:fixed; pointer-events:none; z-index:60; background:var(--ink); color:#fff; font-size:.8rem; line-height:1.45; padding:8px 10px; border-radius:6px; max-width:260px; opacity:0; transition:opacity .12s;}
+  .dna-tip b{display:block;}
+  @media (max-width:640px){ .dna-foot b{display:block;} }
+
+  @media (min-width:721px){ .zz-h .zz-card:hover .zz-hint, .zz-h .zz-card:focus-within .zz-hint{opacity:.8 !important; height:auto !important; margin-top:6px !important; overflow:visible !important;} }
+  .hero .lede + .lede{margin-top:-14px;}
 </style>
 <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -988,7 +1010,8 @@
 
 <section class="hero wrap" id="about">
   <h1 class="hero-greeting">G&rsquo;day, I'm <span class="accent-name">Sourav</span>.</h1>
-  <p class="lede">My experience spans over two decades of delivery, consultation and advisory services across Technology (Atlassian), Consulting (Accenture, Capgemini) and Financial Services (Westpac, Humm). I am GAICD accredited from the Australian Institute of Company Directors, and UCLA Corporate Governance certified (North American Company Directors). I also hold a double MBA (Executive) from UCLA Anderson School of Management, California, and the National University of Singapore, and I have also completed a Business Strategy and Finance course from INSEAD, as well as an AI Strategy course from UC Berkeley.</p>
+  <p class="lede">I am a senior leader in the data space with over twenty years of delivery, consultation and advisory services in Technology, Consulting and Financial Services sectors. I build the teams, products and services around data that help organisations make better decisions.</p>
+  <p class="lede">I also offer services as a Fractional CFO and COO and a business advisor to startups. I am a dual Executive MBA (UCLA, NUS) and a GAICD. I am also an Angel Investor, an AI practitioner (building my own tools), and a photographer and commercial photo-editor on the side.</p>
   <div class="offer" id="offer">
     <h2 class="of-title">What I offer</h2>
     <p class="of-sub">Five ways to work with me. Click a service for more.</p>
@@ -1519,6 +1542,13 @@
     <div class="block-head">
       <h2>Experience</h2>
       <p>Across Tech, Consulting and Finance, in APAC, ANZ and the USA.</p>
+    </div>
+    <div class="dna" id="dna">
+      <h3 class="dna-t">Data is in my DNA</h3>
+      <p class="dna-lead">From ETL for US banks to commercial decisions, I&rsquo;ve worked across the whole data chain. One strand is data engineering and the other is data analysis.</p>
+      <div class="dna-leg"><span><i style="background:var(--de)"></i>Engineering and modelling</span><span><i style="background:var(--da)"></i>Reporting and analytics</span><span><i style="background:var(--dd)"></i>Insight and decision</span></div>
+      <div class="dna-fig"></div>
+      <p class="dna-foot"><b>Where I add most value:</b> the decision end of the chain, turning data into insight and insight into a decision. <span class="dna-hint">Hover over or tap a rung for the tools.</span></p>
     </div>
     <div class="htl-legend"><span class="htl-lg"><i style="background:#1F6F6F"></i>Consulting</span><span class="htl-lg"><i style="background:#A9762C"></i>Financial services</span><span class="htl-lg"><i style="background:#3E5C8A"></i>Technology</span><span class="htl-lg"><i style="background:#8A4F6B"></i>Startups</span><span class="htl-tap">Tap a role for details</span><span class="htl-swipe">Swipe to see more &rarr;</span></div>
     <div class="zz-hscroll"><div class="zz zz-h" role="list" aria-label="Career timeline">
@@ -2569,7 +2599,7 @@ document.querySelector('.wm-name').addEventListener('click',function(e){ e.preve
   function show(it){
     items.forEach(function(x){ x.classList.toggle('on',x===it); });
     var c=it.querySelector('.zz-card'), inn=c.querySelector('.zz-in');
-    det.style.setProperty('--c',it.style.getPropertyValue('--c'));
+    det.classList.add('open'); det.style.setProperty('--c',it.style.getPropertyValue('--c'));
     det.innerHTML='<div class="zd-in"><div class="zd-h"><span class="zd-org">'+c.querySelector('.zz-org').innerHTML+'</span><span class="zd-role">'+c.querySelector('.zz-role').innerHTML+'</span></div>'+(inn?inn.innerHTML:'')+'</div>';
   }
   items.forEach(function(it){
@@ -2578,8 +2608,8 @@ document.querySelector('.wm-name').addEventListener('click',function(e){ e.preve
     c.addEventListener('click',function(e){ if(mq.matches){ e.stopImmediatePropagation(); show(it); } },true);
     c.addEventListener('focus',function(){ if(mq.matches) show(it); });
   });
-  var start=items.filter(function(it){ return /Atlassian/.test(it.querySelector('.zz-org').textContent); })[0]||items[0];
-  show(start);
+  function clear(){ items.forEach(function(x){ x.classList.remove('on'); }); det.classList.remove('open'); }
+  items.forEach(function(it){ var c=it.querySelector('.zz-card'); c.addEventListener('mouseleave',function(){ if(mq.matches) clear(); }); c.addEventListener('blur',function(){ if(mq.matches) clear(); }); });
 })();
 </script>
 <script>
@@ -2620,6 +2650,75 @@ document.querySelector('.wm-name').addEventListener('click',function(e){ e.preve
     tr.appendChild(sg); var t=document.createElement('span'); t.className='ind-tot'; t.textContent=tot; tr.appendChild(t); bars.appendChild(tr);
   });
   root.querySelector('.ind-tw').innerHTML='<table><thead><tr><th>Industry</th><th>Firm</th><th>Count</th><th>Clients</th></tr></thead><tbody>'+rows+'</tbody></table>';
+  window.addEventListener('scroll',hide,{passive:true});
+})();
+</script>
+<script>
+(function(){
+  var box=document.querySelector('#dna .dna-fig'); if(!box) return;
+  var S=[
+   ['ETL development','Informatica PowerCenter, SSIS','e','Started as an ETL developer for US banks'],
+   ['Data modelling','ERwin, UML','e','Logical and physical models for enterprise data'],
+   ['Data warehouses','Enterprise data warehouses','e','A single source of truth across functions'],
+   ['Metadata & master data','MDM, metadata management','e','Maintaining reference and master data'],
+   ['Business data vault','Data Vault 2.0 (CDVDM)','e','Data marts on business vault models, distinct from the raw vault in later data lakes'],
+   ['Dimensional models','Kimball','e','Built for multiple companies in consulting'],
+   ['Semantic models','SSAS, metrics layers','e','One definition, consumed everywhere'],
+   ['Database management','SQL Server, Oracle','e','Running the platforms underneath'],
+   ['Reporting','SSRS, Business Objects, MicroStrategy','a','Where it began: reporting and dashboarding'],
+   ['Dashboards','QlikView, Tableau','a','Self-serve visual analytics at enterprise scale'],
+   ['Analytics & data science','Cohorts, CLV, churn models','a','From describing to predicting'],
+   ['Insight','Narratives leaders act on','d','Translating data into insight'],
+   ['Decision','Commercial judgement','d','Insight into decisions, and decisions into results']];
+  var C={e:'var(--de)',a:'var(--da)',d:'var(--dd)'}, NS='http://www.w3.org/2000/svg';
+  var tip=document.createElement('div'); tip.className='dna-tip'; document.body.appendChild(tip);
+  function show(x,y,s){ tip.innerHTML='<b>'+s[0]+'</b>'+s[1]+'<br><span style="opacity:.75">'+s[3]+'</span>'; tip.style.opacity=1; tip.style.left=Math.max(8,Math.min(x+14,innerWidth-270))+'px'; tip.style.top=(y+14)+'px'; }
+  function hide(){ tip.style.opacity=0; [].forEach.call(box.querySelectorAll('.rung.on'),function(r){r.classList.remove('on');}); }
+  function draw(){
+    box.innerHTML=''; var vert=box.clientWidth<640, N=S.length;
+    var W=vert?360:1040, H=vert?N*58+60:330;
+    var svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox','0 0 '+W+' '+H); svg.setAttribute('role','img'); svg.setAttribute('aria-label','Double helix showing the stages of the data chain, from ETL development to decision'); box.appendChild(svg);
+    function el(t,a,p){ var e=document.createElementNS(NS,t); for(var k in a) e.setAttribute(k,a[k]); (p||svg).appendChild(e); return e; }
+    var a0=vert?30:40, a1=vert?H-30:1000, mid=vert?110:165, A=vert?40:46, turns=2.25;
+    function off(u,ph){ return mid+A*Math.sin((u-a0)/(a1-a0)*turns*2*Math.PI+ph); }
+    function pt(u,ph){ return vert?[off(u,ph),u]:[u,off(u,ph)]; }
+    function path(ph){ var d=''; for(var u=a0;u<=a1;u+=4){ var p=pt(u,ph); d+=(u==a0?'M':'L')+p[0].toFixed(1)+' '+p[1].toFixed(1);} return d; }
+    var g=el('g',{});
+    S.forEach(function(s,i){
+      var u=a0+(a1-a0)*(i+.5)/N, p1=pt(u,0), p2=pt(u,Math.PI), col=C[s[2]];
+      var r=el('g',{'class':'rung',tabindex:0,role:'button','aria-label':s[0]+': '+s[1]},g);
+      el('line',{'class':'rl',x1:p1[0],y1:p1[1],x2:p2[0],y2:p2[1],stroke:col,'stroke-width':3,'stroke-linecap':'round'},r);
+      el('circle',{cx:p1[0],cy:p1[1],r:5,fill:col,stroke:'#fff','stroke-width':2},r);
+      el('circle',{cx:p2[0],cy:p2[1],r:5,fill:col,stroke:'#fff','stroke-width':2},r);
+      if(vert){
+        var lx=mid+A+24; el('line',{x1:Math.max(p1[0],p2[0])+8,y1:u,x2:lx-6,y2:u,stroke:'#D6CFBF','stroke-width':1,'stroke-dasharray':'2 3'},r);
+        var t=el('text',{x:lx,y:u+4,'font-size':14,'font-weight':700,fill:'#171B26'},r); t.textContent=s[0];
+        el('rect',{x:0,y:u-24,width:W,height:48,fill:'transparent'},r);
+      } else {
+        var top=i%2==0, ty=top?mid-A-34:mid+A+40;
+        el('line',{x1:u,y1:top?Math.min(p1[1],p2[1])-8:Math.max(p1[1],p2[1])+8,x2:u,y2:top?ty+8:ty-22,stroke:'#D6CFBF','stroke-width':1,'stroke-dasharray':'2 3'},r);
+        var t=el('text',{x:u,y:ty,'text-anchor':'middle','font-size':13,'font-weight':700,fill:'#171B26'},r);
+        var w=s[0].split(' '); if(s[0].length>14&&w.length>1){ var h=Math.ceil(w.length/2); el('tspan',{x:u,dy:0},t).textContent=w.slice(0,h).join(' '); el('tspan',{x:u,dy:15},t).textContent=w.slice(h).join(' '); } else t.textContent=s[0];
+        el('rect',{x:u-36,y:20,width:72,height:290,fill:'transparent'},r);
+      }
+      r.addEventListener('mousemove',function(e){ show(e.clientX,e.clientY,s); });
+      r.addEventListener('mouseleave',hide);
+      r.addEventListener('focus',function(){ var b=r.getBoundingClientRect(); show(b.left,b.bottom,s); });
+      r.addEventListener('blur',hide);
+      r.addEventListener('click',function(e){ hide(); r.classList.add('on'); show(e.clientX,e.clientY,s); });
+    });
+    el('path',{d:path(0),fill:'none',stroke:'var(--de)','stroke-width':4,'stroke-linecap':'round',opacity:.9},g);
+    el('path',{d:path(Math.PI),fill:'none',stroke:'var(--da)','stroke-width':4,'stroke-linecap':'round',opacity:.9},g);
+    if(vert){
+      el('text',{x:mid,y:16,'font-size':12,fill:'#4A4F5C','text-anchor':'middle'},g).textContent='↑ Source systems';
+      el('text',{x:mid,y:H-6,'font-size':12,fill:'#4A4F5C','text-anchor':'middle'},g).textContent='↓ Business decisions';
+    } else {
+      el('text',{x:a0,y:318,'font-size':12,fill:'#4A4F5C'},g).textContent='← Source systems';
+      el('text',{x:a1,y:318,'font-size':12,fill:'#4A4F5C','text-anchor':'end'},g).textContent='Business decisions →';
+    }
+  }
+  draw(); var lastV=box.clientWidth<640;
+  window.addEventListener('resize',function(){ var v=box.clientWidth<640; if(v!==lastV){ lastV=v; draw(); } });
   window.addEventListener('scroll',hide,{passive:true});
 })();
 </script>
