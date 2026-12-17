@@ -1119,6 +1119,12 @@
   #experience .block-head{max-width:none;}
   #experience .dna-lead{max-width:none;}
   @media (max-width:760px){ .wo-who{gap:10px;} .wo-who > .wo-pane{margin:2px 0 14px;} .wo-who button{scroll-margin-top:84px;} .wo-who button[aria-pressed="true"] .wo-ic::after{content:none;} .wo-who button::after{content:"+"; margin-left:auto; font-size:1.3rem; line-height:1; opacity:.6;} .wo-who button[aria-pressed="true"]::after{content:"\2212";} }
+  .fw-more-btn{display:none;}
+  @media (max-width:760px){
+    .fw-featured:not(.fw-show-all) > .fw-card:nth-child(n+6){display:none;}
+    .fw-more-btn{display:block; margin:14px auto 0; font:inherit; font-size:.9rem; font-weight:500; color:var(--brass-deep); background:var(--paper-hi); border:1px solid var(--brass); border-radius:24px; padding:10px 22px; cursor:pointer;}
+    .fw-featured:not(.fw-show-all) + .fw-more-btn .less, .fw-featured.fw-show-all + .fw-more-btn .more{display:none;}
+  }
 </style>
 <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -1654,6 +1660,18 @@
     </button>
   </div>
 </div>
+<button type="button" class="fw-more-btn" aria-label="Show or hide the remaining success stories"><span class="more">Show 5 more success stories &darr;</span><span class="less">Show fewer &uarr;</span></button>
+<script>
+(function(){
+  var b=document.querySelector('.fw-more-btn'), g=document.querySelector('.fw-featured'); if(!b||!g) return;
+  b.addEventListener('click',function(){
+    var open=g.classList.toggle('fw-show-all');
+    if(!open){ var c=g.children[4]; if(c) c.scrollIntoView({behavior:'smooth',block:'center'}); }
+    else { var c6=g.children[5]; if(c6) setTimeout(function(){ c6.scrollIntoView({behavior:'smooth',block:'center'}); },30); }
+    window.dispatchEvent(new Event('resize'));
+  });
+})();
+</script>
 <div class="fw-panels">
   <div class="fw-panel" id="fw-s1" style="--c:#8A4F6B" tabindex="-1">
     <div class="fw-phead">
@@ -2881,7 +2899,7 @@ document.querySelector('.wm-name').addEventListener('click',function(e){ e.preve
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeAll(); });
   document.querySelectorAll('a[data-fw]').forEach(function(a){ a.addEventListener('click',function(e){
     var i=-1; cards.forEach(function(c,k){ if(c.querySelector('.fw-inner').getAttribute('aria-controls')===a.getAttribute('data-fw')) i=k; }); if(i<0) return;
-    e.preventDefault(); var dd=cards[i].closest('details'); if(dd) dd.open=true; cards[i].scrollIntoView({behavior:'smooth',block:'center'}); setTimeout(function(){ cards[i].classList.add('flipped'); open(i); },500);
+    e.preventDefault(); var dd=cards[i].closest('details'); if(dd) dd.open=true; var fg=cards[i].closest('.fw-featured'); if(fg) fg.classList.add('fw-show-all'); cards[i].scrollIntoView({behavior:'smooth',block:'center'}); setTimeout(function(){ cards[i].classList.add('flipped'); open(i); },500);
   }); });
 })();
 </script>
@@ -3218,6 +3236,7 @@ document.querySelector('.wm-name').addEventListener('click',function(e){ e.preve
   function scrollTo(el){ if(!el) return; var tall=el.getBoundingClientRect().height>innerHeight*0.55; el.style.scrollMarginTop='90px'; el.scrollIntoView({behavior:'smooth', block: tall?'start':'center'}); el.classList.remove('srch-hit'); void el.offsetWidth; el.classList.add('srch-hit'); setTimeout(function(){ el.classList.remove('srch-hit'); },2900); }
   function reveal(el){
     var wait=60;
+    var fg=el.closest('.fw-featured'); if(fg) fg.classList.add('fw-show-all');
     var wp=el.closest('.wo-pane'); if(wp && wp.hidden){ var wb=document.querySelector('.wo-who button[data-aud="'+wp.getAttribute('data-aud')+'"]'); if(wb){ wb.click(); wait=Math.max(wait,120); } }
     var pn=el.closest('.of-panel'); if(pn && pn.hidden){ var c=document.querySelector('.of-card[aria-controls="'+pn.id+'"]'); if(c){ c.click(); wait=560; } }
     var d=el.closest('details'); while(d){ d.open=true; d=d.parentElement && d.parentElement.closest('details'); }
