@@ -1068,9 +1068,9 @@
   .wo-who button:focus-visible{outline:2px solid var(--c); outline-offset:2px;}
   .wo-who button[aria-pressed="true"]{background:var(--c); border-color:var(--c); color:#fff;}
   .wo-who button[aria-pressed="true"] .wo-ic{background:rgba(255,255,255,.18); color:#fff;}
-  .wo-who span{line-height:1.2;}
-  .wo-who b{display:block; font-family:var(--serif); font-weight:400; font-size:1.15rem; line-height:1.2;}
-  .wo-who small{display:block; font-size:.78rem; line-height:1.3; opacity:.75; margin-top:1px;}
+  .wo-who button span{line-height:1.2;}
+  .wo-who button b{display:block; font-family:var(--serif); font-weight:400; font-size:1.15rem; line-height:1.2;}
+  .wo-who button small{display:block; font-size:.78rem; line-height:1.3; opacity:.75; margin-top:1px;}
   .wo-ic{width:42px; height:42px; border-radius:50%; display:grid; place-items:center; color:var(--c); background:color-mix(in srgb, var(--c) 12%, transparent); flex-shrink:0;}
   .wo-ic svg{width:22px; height:22px;}
   .wo-pane{animation:woIn .35s ease;}
@@ -1118,6 +1118,7 @@
   details.more-acc .more-body .fw-panels:empty{display:none;}
   #experience .block-head{max-width:none;}
   #experience .dna-lead{max-width:none;}
+  @media (max-width:760px){ .wo-who{gap:10px;} .wo-who > .wo-pane{margin:2px 0 14px;} .wo-who button{scroll-margin-top:84px;} .wo-who button[aria-pressed="true"] .wo-ic::after{content:none;} .wo-who button::after{content:"+"; margin-left:auto; font-size:1.3rem; line-height:1; opacity:.6;} .wo-who button[aria-pressed="true"]::after{content:"\2212";} }
 </style>
 <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -1230,10 +1231,30 @@
 <script>
 (function(){
   var bs=[].slice.call(document.querySelectorAll('.wo-who button')); if(!bs.length) return;
-  bs.forEach(function(b){ b.addEventListener('click',function(){
+  var who=document.querySelector('.wo-who'), panes=[].slice.call(document.querySelectorAll('.wo-pane'));
+  var after=who.nextSibling, mq=window.matchMedia('(max-width:760px)');
+  function select(b){
     bs.forEach(function(o){ o.setAttribute('aria-pressed', o===b?'true':'false'); });
-    document.querySelectorAll('.wo-pane').forEach(function(p){ p.hidden = p.getAttribute('data-aud')!==b.getAttribute('data-aud'); });
+    panes.forEach(function(p){ p.hidden = !b || p.getAttribute('data-aud')!==b.getAttribute('data-aud'); });
+  }
+  function layout(){
+    if(mq.matches){
+      panes.forEach(function(p){ var b=who.querySelector('button[data-aud="'+p.getAttribute('data-aud')+'"]'); who.insertBefore(p, b.nextSibling); });
+      select(null);
+    } else {
+      panes.forEach(function(p){ who.parentNode.insertBefore(p, after); });
+      select(bs.filter(function(o){ return o.getAttribute('aria-pressed')==='true'; })[0] || bs[0]);
+    }
+  }
+  bs.forEach(function(b){ b.addEventListener('click',function(){
+    if(mq.matches){
+      if(b.getAttribute('aria-pressed')==='true'){ select(null); return; }
+      select(b);
+      setTimeout(function(){ b.scrollIntoView({behavior:'smooth', block:'start'}); }, 30);
+    } else select(b);
   }); });
+  if(mq.addEventListener) mq.addEventListener('change',layout); else if(mq.addListener) mq.addListener(layout);
+  layout();
   document.querySelectorAll('.wo-cta').forEach(function(a){ a.addEventListener('click',function(){
     var sel=document.querySelector('#contact select[name="topic"]'); if(!sel) return; var t=a.getAttribute('data-topic');
     var ok=[].some.call(sel.options,function(o){ return o.text===t; }); if(!ok){ var o=document.createElement('option'); o.text=t; sel.insertBefore(o, sel.lastElementChild); } sel.value=t;
